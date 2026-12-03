@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:00:01.294Z",
+  "updatedAt": "2026-12-03T04:00:13.043Z",
   "members": [
     {
       "id": "OPQ",
@@ -20,7 +20,7 @@
       "id": "球球",
       "nickname": "球球",
       "alias": "",
-      "flowers": 37,
+      "flowers": 38,
       "avatar": ""
     },
     {
@@ -32,6 +32,14 @@
     }
   ],
   "records": [
+    {
+      "id": "r_1796270413042_eot0hs",
+      "fromId": "sunshine",
+      "toId": "球球",
+      "flowers": 1,
+      "reason": "下了一颗蛋",
+      "at": "2026-12-03T04:00:13.042Z"
+    },
     {
       "id": "r_1796270401294_a93fqd",
       "fromId": "sunshine",
