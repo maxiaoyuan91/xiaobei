@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:00:13.043Z",
+  "updatedAt": "2026-12-03T04:00:36.098Z",
   "members": [
     {
       "id": "OPQ",
@@ -20,7 +20,7 @@
       "id": "球球",
       "nickname": "球球",
       "alias": "",
-      "flowers": 38,
+      "flowers": 39,
       "avatar": ""
     },
     {
@@ -32,6 +32,14 @@
     }
   ],
   "records": [
+    {
+      "id": "r_1796270436098_nexr0v",
+      "fromId": "sunshine",
+      "toId": "球球",
+      "flowers": 1,
+      "reason": "补2号自己吃药",
+      "at": "2026-12-03T04:00:36.098Z"
+    },
     {
       "id": "r_1796270413042_eot0hs",
       "fromId": "sunshine",
